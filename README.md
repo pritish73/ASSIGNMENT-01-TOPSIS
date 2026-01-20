@@ -1,9 +1,9 @@
 # Assignment 01 - TOPSIS
 
-**Course:** UCS654 — Predictive Analytics using Statistics
-**Assignment:** TOPSIS (Assignment-01)
-**Author:** Pritish Dutta
-**Roll No:** 102303473
+- **Course:** UCS654 — Predictive Analytics using Statistics
+- **Assignment:** TOPSIS (Assignment-01)
+- **Author:** Pritish Dutta
+- **Roll No:** 102303473
 ---
 
 ## Overview
